@@ -1,0 +1,10 @@
+"","Chisq","Df","Pr(>Chisq)"
+"genotype",4.6,2,0.099
+"treatment",1.2,1,0.28
+"bin",79,5,1.1e-15
+"sex",0.033,1,0.86
+"tank",1.1,4,0.9
+"genotype:treatment",0.27,2,0.87
+"genotype:bin",2.5,10,0.99
+"treatment:bin",4.4,5,0.49
+"genotype:treatment:bin",3.1,10,0.98
