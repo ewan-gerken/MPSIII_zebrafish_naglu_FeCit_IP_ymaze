@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="432.00pt"
+   height="432.00pt"
+   viewBox="0 0 432.00 432.00"
+   version="1.1"
+   id="svg773"
+   sodipodi:docname="nagluIPmodel_combinedrepsv3.svg"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs777" />
+  <sodipodi:namedview
+     id="namedview775"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt"
+     showgrid="false"
+     inkscape:zoom="2.7361111"
+     inkscape:cx="112.38579"
+     inkscape:cy="171.04569"
+     inkscape:window-width="1920"
+     inkscape:window-height="986"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg773" />
+  <g
+     class="svglite"
+     id="g771">
+    <defs
+       id="defs543">
+      <style
+         type="text/css"
+         id="style541"><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+    </defs>
+    <rect
+       width="100%"
+       height="100%"
+       style="stroke: none; fill: #FFFFFF;"
+       id="rect545" />
+    <defs
+       id="defs550">
+      <clipPath
+         id="cpMC4wMHw0MzIuMDB8MC4wMHw0MzIuMDA=">
+        <rect
+           x="0.00"
+           y="0.00"
+           width="432.00"
+           height="432.00"
+           id="rect547" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpMC4wMHw0MzIuMDB8MC4wMHw0MzIuMDA=)"
+       id="g554">
+      <rect
+         x="0.00"
+         y="0.000000000000057"
+         width="432.00"
+         height="432.00"
+         style="stroke-width: 1.07; stroke: #FFFFFF; fill: #FFFFFF;"
+         id="rect552" />
+    </g>
+    <defs
+       id="defs559">
+      <clipPath
+         id="cpNTEuMzJ8NDI2LjUyfDQ0Ljk1fDM0Mi44Mw==">
+        <rect
+           x="51.32"
+           y="44.95"
+           width="375.20"
+           height="297.88"
+           id="rect556" />
+      </clipPath>
+    </defs>
+    <g
+       clip-path="url(#cpNTEuMzJ8NDI2LjUyfDQ0Ljk1fDM0Mi44Mw==)"
+       id="g653">
+      <rect
+         x="51.32"
+         y="44.95"
+         width="375.20"
+         height="297.88"
+         style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"
+         id="rect561" />
+      <polyline
+         points="51.32,312.36 426.52,312.36 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline563" />
+      <polyline
+         points="51.32,278.52 426.52,278.52 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline565" />
+      <polyline
+         points="51.32,244.67 426.52,244.67 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline567" />
+      <polyline
+         points="51.32,210.82 426.52,210.82 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline569" />
+      <polyline
+         points="51.32,176.97 426.52,176.97 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline571" />
+      <polyline
+         points="51.32,143.12 426.52,143.12 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline573" />
+      <polyline
+         points="51.32,109.27 426.52,109.27 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline575" />
+      <polyline
+         points="51.32,75.42 426.52,75.42 "
+         style="stroke-width: 0.53; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline577" />
+      <polyline
+         points="51.32,329.29 426.52,329.29 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline579" />
+      <polyline
+         points="51.32,295.44 426.52,295.44 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline581" />
+      <polyline
+         points="51.32,261.59 426.52,261.59 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline583" />
+      <polyline
+         points="51.32,227.74 426.52,227.74 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline585" />
+      <polyline
+         points="51.32,193.89 426.52,193.89 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline587" />
+      <polyline
+         points="51.32,160.04 426.52,160.04 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline589" />
+      <polyline
+         points="51.32,126.19 426.52,126.19 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline591" />
+      <polyline
+         points="51.32,92.34 426.52,92.34 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline593" />
+      <polyline
+         points="51.32,58.49 426.52,58.49 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline595" />
+      <polyline
+         points="121.67,342.83 121.67,44.95 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline597" />
+      <polyline
+         points="238.92,342.83 238.92,44.95 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline599" />
+      <polyline
+         points="356.17,342.83 356.17,44.95 "
+         style="stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;"
+         id="polyline601" />
+      <circle
+         cx="107.01"
+         cy="229.77"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #000004; fill: #000004;"
+         id="circle603" />
+      <circle
+         cx="224.26"
+         cy="210.02"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #000004; fill: #000004;"
+         id="circle605" />
+      <circle
+         cx="341.51"
+         cy="150.05"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #000004; fill: #000004;"
+         id="circle607" />
+      <circle
+         cx="136.33"
+         cy="150.40"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #F3771A; fill: #F3771A;"
+         id="circle609" />
+      <circle
+         cx="253.58"
+         cy="219.66"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #F3771A; fill: #F3771A;"
+         id="circle611" />
+      <circle
+         cx="370.83"
+         cy="218.50"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #F3771A; fill: #F3771A;"
+         id="circle613" />
+      <polyline
+         points="99.69,187.13 114.34,187.13 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline615" />
+      <polyline
+         points="107.01,187.13 107.01,261.24 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline617" />
+      <polyline
+         points="99.69,261.24 114.34,261.24 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline619" />
+      <polyline
+         points="216.94,178.79 231.59,178.79 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline621" />
+      <polyline
+         points="224.26,178.79 224.26,235.93 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline623" />
+      <polyline
+         points="216.94,235.93 231.59,235.93 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline625" />
+      <polyline
+         points="334.19,72.01 348.84,72.01 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline627" />
+      <polyline
+         points="341.51,72.01 341.51,211.08 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline629" />
+      <polyline
+         points="334.19,211.08 348.84,211.08 "
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="polyline631" />
+      <polyline
+         points="129.00,98.45 143.65,98.45 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline633" />
+      <polyline
+         points="136.33,98.45 136.33,194.20 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline635" />
+      <polyline
+         points="129.00,194.20 143.65,194.20 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline637" />
+      <polyline
+         points="246.25,190.00 260.90,190.00 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline639" />
+      <polyline
+         points="253.58,190.00 253.58,244.01 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline641" />
+      <polyline
+         points="246.25,244.01 260.90,244.01 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline643" />
+      <polyline
+         points="363.50,137.73 378.15,137.73 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline645" />
+      <polyline
+         points="370.83,137.73 370.83,269.41 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline647" />
+      <polyline
+         points="363.50,269.41 378.15,269.41 "
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="polyline649" />
+      <rect
+         x="51.32"
+         y="44.95"
+         width="375.20"
+         height="297.88"
+         style="stroke-width: 1.07; stroke: #333333;"
+         id="rect651" />
+    </g>
+    <g
+       clip-path="url(#cpMC4wMHw0MzIuMDB8MC4wMHw0MzIuMDA=)"
+       id="g769">
+      <text
+         x="23.04"
+         y="332.33"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text655">0.00</text>
+      <text
+         x="23.04"
+         y="298.48"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text657">0.05</text>
+      <text
+         x="23.04"
+         y="264.63"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text659">0.10</text>
+      <text
+         x="23.04"
+         y="230.78"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text661">0.15</text>
+      <text
+         x="23.04"
+         y="196.93"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text663">0.20</text>
+      <text
+         x="23.04"
+         y="163.08"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text665">0.25</text>
+      <text
+         x="23.04"
+         y="129.23"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text667">0.30</text>
+      <text
+         x="23.04"
+         y="95.38"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text669">0.35</text>
+      <text
+         x="23.04"
+         y="61.53"
+         style="font-size: 12.00px;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="23.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text671">0.40</text>
+      <polyline
+         points="48.58,329.29 51.32,329.29 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline673" />
+      <polyline
+         points="48.58,295.44 51.32,295.44 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline675" />
+      <polyline
+         points="48.58,261.59 51.32,261.59 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline677" />
+      <polyline
+         points="48.58,227.74 51.32,227.74 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline679" />
+      <polyline
+         points="48.58,193.89 51.32,193.89 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline681" />
+      <polyline
+         points="48.58,160.04 51.32,160.04 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline683" />
+      <polyline
+         points="48.58,126.19 51.32,126.19 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline685" />
+      <polyline
+         points="48.58,92.34 51.32,92.34 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline687" />
+      <polyline
+         points="48.58,58.49 51.32,58.49 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline689" />
+      <polyline
+         points="121.67,345.57 121.67,342.83 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline691" />
+      <polyline
+         points="238.92,345.57 238.92,342.83 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline693" />
+      <polyline
+         points="356.17,345.57 356.17,342.83 "
+         style="stroke-width: 1.07; stroke: #333333; stroke-linecap: butt;"
+         id="polyline695" />
+      <text
+         x="110.56"
+         y="362.08"
+         style="font-size: 20.00px; font-weight: bold;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="22.22px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text697">wt</text>
+      <text
+         x="223.92"
+         y="362.08"
+         style="font-size: 20.00px; font-weight: bold;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="30.00px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text699">het</text>
+      <text
+         x="335.06"
+         y="362.08"
+         style="font-size: 20.00px; font-weight: bold;fill: #4D4D4D; font-family: &quot;Arial&quot;;"
+         textLength="42.22px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text701">hom</text>
+      <text
+         transform="translate(16.93,303.38) rotate(-90)"
+         style="font-size: 16.00px; font-family: &quot;Arial&quot;;"
+         textLength="71.19px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text703">Estimated</text>
+      <text
+         transform="translate(16.93,227.74) rotate(-90)"
+         style="font-size: 16.00px; font-family: &quot;Arial&quot;;"
+         textLength="65.89px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text705">repetition</text>
+      <text
+         transform="translate(16.93,157.40) rotate(-90)"
+         style="font-size: 16.00px; font-family: &quot;Arial&quot;;"
+         textLength="73.00px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text707">probability</text>
+      <rect
+         x="127.44"
+         y="387.22"
+         width="222.96"
+         height="39.31"
+         style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"
+         id="rect709" />
+      <text
+         x="132.92"
+         y="412.24"
+         style="font-size: 15.00px; font-family: &quot;Arial&quot;;"
+         textLength="63.39px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text711">treatment</text>
+      <rect
+         x="201.79"
+         y="392.69"
+         width="28.35"
+         height="28.35"
+         style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"
+         id="rect713" />
+      <circle
+         cx="215.96"
+         cy="406.87"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #000004; fill: #000004;"
+         id="circle715" />
+      <line
+         x1="204.62"
+         y1="406.87"
+         x2="227.30"
+         y2="406.87"
+         style="stroke-width: 2.77; stroke: #000004; stroke-linecap: butt;"
+         id="line717" />
+      <rect
+         x="277.66"
+         y="392.69"
+         width="28.35"
+         height="28.35"
+         style="stroke-width: 1.07; stroke: none; fill: #FFFFFF;"
+         id="rect719" />
+      <circle
+         cx="291.83"
+         cy="406.87"
+         r="11.02"
+         style="stroke-width: 0.71; stroke: #F3771A; fill: #F3771A;"
+         id="circle721" />
+      <line
+         x1="280.49"
+         y1="406.87"
+         x2="303.17"
+         y2="406.87"
+         style="stroke-width: 2.77; stroke: #F3771A; stroke-linecap: butt;"
+         id="line723" />
+      <text
+         x="235.62"
+         y="411.88"
+         style="font-size: 14.00px; font-family: &quot;Arial&quot;;"
+         textLength="36.56px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text725">saline</text>
+      <text
+         x="311.48"
+         y="411.88"
+         style="font-size: 14.00px; font-family: &quot;Arial&quot;;"
+         textLength="33.44px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text727">FeCit</text>
+      <text
+         x="63.15"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="25.39px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text729">Effect</text>
+      <text
+         x="91.32"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="8.34px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text731">of</text>
+      <text
+         x="102.44"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="41.16px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text733">genotype</text>
+      <text
+         x="146.38"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="6.11px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text735">p</text>
+      <text
+         x="155.27"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="5.84px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text737">=</text>
+      <text
+         x="163.90"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="19.47px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text739">0.15</text>
+      <text
+         x="183.37"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="2.78px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text741">,</text>
+      <text
+         x="188.93"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="42.25px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text743">treatment</text>
+      <text
+         x="233.96"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="6.11px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text745">p</text>
+      <text
+         x="242.85"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="5.84px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text747">=</text>
+      <text
+         x="251.47"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="19.47px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text749">0.66</text>
+      <text
+         x="270.94"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="2.78px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text751">,</text>
+      <text
+         x="276.51"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="41.16px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text753">genotype</text>
+      <text
+         x="320.44"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="3.89px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text755">*</text>
+      <text
+         x="327.12"
+         y="37.37"
+         style="font-size: 10.00px; font-family: &quot;Arial&quot;;"
+         textLength="42.25px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text757">treatment</text>
+      <text
+         x="372.15"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="6.11px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text759">p</text>
+      <text
+         x="381.04"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="5.84px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text761">=</text>
+      <text
+         x="389.66"
+         y="37.37"
+         style="font-size: 10.00px; font-weight: bold; font-family: &quot;Arial&quot;;"
+         textLength="25.03px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text763">0.027</text>
+      <text
+         x="186.52"
+         y="20.93"
+         style="font-size: 18.00px; font-weight: bold; font-style: italic; font-family: &quot;Arial&quot;;"
+         textLength="48.02px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text765">naglu</text>
+      <text
+         x="234.54"
+         y="15.78"
+         style="font-size: 14.40px; font-weight: bold; font-style: italic; font-family: &quot;Arial&quot;;"
+         textLength="56.78px"
+         lengthAdjust="spacingAndGlyphs"
+         id="text767">A603Efs</text>
+    </g>
+  </g>
+  <text
+     x="180.28999"
+     y="64.029999"
+     text-anchor="middle"
+     style="font-size:14.23px;font-family:Arial;white-space:pre"
+     textLength="67.589996"
+     lengthAdjust="spacingAndGlyphs"
+     id="text112"
+     transform="translate(-57.458694,15.237067)">p = 0.0099</text>
+  <line
+     x1="108.02271"
+     y1="81.624146"
+     x2="108.02271"
+     y2="92.044151"
+     style="fill:none;stroke:#000000;stroke-width:0.64;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+     id="line118" />
+  <line
+     x1="136.31747"
+     y1="81.425934"
+     x2="108.34761"
+     y2="81.425934"
+     style="fill:none;stroke:#000000;stroke-width:0.647494;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none"
+     id="line118-6" />
+  <line
+     x1="136.325"
+     y1="81.624146"
+     x2="136.325"
+     y2="92.044151"
+     style="fill:none;stroke:#000000;stroke-width:0.64;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10"
+     id="line118-9" />
+</svg>

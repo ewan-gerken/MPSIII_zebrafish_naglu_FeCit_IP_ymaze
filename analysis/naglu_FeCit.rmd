@@ -173,8 +173,8 @@ Genotype proportions divided by treatment look as even as I could expect which i
   ggplot(aes(x = genotype)) + 
   geom_bar(aes(fill = treatment), 
            colour = "black", alpha = 0.6,
-           width = 0.7) +
-  scale_y_continuous(limits = c(0,48), breaks = seq(0,48,4)) +
+           width = 0.7, position = position_dodge()) +
+  scale_y_continuous(limits = c(0,24), breaks = seq(0,24,2)) +
   scale_fill_viridis_d(option = "inferno", end = 0.7) + 
   theme(legend.position = "bottom",
         legend.text = element_text(size = 14),
@@ -190,7 +190,7 @@ Genotype proportions divided by treatment look as even as I could expect which i
 
 saveRDS(nagluIPgenoproportions, "data/R objects/nagluIPgenoproportions.rds")
 
-ggsave(filename = "nagluIPgenoproportions_figV1_narrow.svg", path = "output", width = 6, height = 6, dpi = 300)
+ggsave(filename = "nagluIPgenoproportions_figV2_narrow.svg", path = "output", width = 6, height = 6, dpi = 300)
 ```
 
 
@@ -675,6 +675,22 @@ print(emmeans(naglu_FeCit_turns_glm_JUST_fishid, ~ genotype * treatment), type =
                 width = 0.25,
                 size = 1.3,
                 position = position_dodge(width = 0.5)) +
+  stat_pvalue_manual(
+    emmeans(naglu_FeCit_turns_glm_JUST_fishid, pairwise ~ treatment | genotype, adjust = "tukey") %>%
+      .$contrasts %>%
+      as.data.frame() %>%
+      separate(contrast, into = c("group1", "group2"), sep = " - ") %>%
+      dplyr::filter(p.value < 0.05) %>%  
+      mutate(
+       y.position = 75,
+         label = sprintf("p = %.2g", p.value)           # 2 sig digits
+      ),
+    size = 5,
+    step.increase = 0.1,
+    y.position = "y.position",
+    bracket.nudge.y = 0,
+    tip.length = 0.05
+  ) +
   theme(plot.subtitle = element_markdown(size = 12, hjust = 0.5),
         legend.position = "bottom",
         plot.title = element_markdown(size = 18, hjust = 0.5), 
@@ -688,7 +704,7 @@ print(emmeans(naglu_FeCit_turns_glm_JUST_fishid, ~ genotype * treatment), type =
         axis.title.x = element_markdown(size = 16, 
                                         margin = unit(c(10, 0, 0, 0), "pt"))) +
         
-  scale_y_continuous(limits = c(0,225), breaks = seq(0,225,20)) +
+  scale_y_continuous(limits = c(0,300), breaks = seq(0,300,25)) +
   scale_color_viridis_d(option = "inferno", end = 0.7) +
   scale_fill_viridis_d(option = "inferno", end = 0.7) +
   labs(y = "Predicted turns per time bin",
@@ -697,7 +713,7 @@ print(emmeans(naglu_FeCit_turns_glm_JUST_fishid, ~ genotype * treatment), type =
        subtitle = "Effect of genotype **p = 0.099**, treatment **p = 0.28**, geno * treat **p = 0.87** "
        )
 
-ggsave(filename = "nagluIPmodel_combinedturnsV2.svg", path = "output", width = 6, height = 6, dpi = 300)
+ggsave(filename = "nagluIPmodel_combinedturnsV3.svg", path = "output", width = 6, height = 6, dpi = 300)
 
 
 ```
@@ -967,7 +983,8 @@ final_data_summedoverbins %>%
                ) +
   facet_wrap(~treatment, ncol = 1) +
   scale_fill_viridis_d() +
-  scale_y_continuous(limits = c(0,550), breaks = seq(0,550,100)) +
+  #scale_y_continuous(limits = c(0,300), breaks = seq(0,300,50)) +
+  coord_cartesian(ylim = c(0, 200)) +
   labs(y = "Number of tetragrams",
        colour = "Tetragram",
        x = "Tetragram")+
@@ -978,7 +995,7 @@ final_data_summedoverbins %>%
         labs(title = "Tetragram frequency of IP-injected ***naglu^A603Efs^*** zebrafish
              in the Y-maze during 1 hour ", y = "tetragram frequency")
 
-ggsave(filename = "nagluIP_tetras_treatmentFacet_figV1.svg", path = "output", width = 12, height = 6, dpi = 300)
+ggsave(filename = "nagluIP_tetras_treatmentFacet_figV3.svg", path = "output", width = 12, height = 6, dpi = 300)
 
 # everything together
 
@@ -1267,6 +1284,22 @@ print(emmeans(naglu_FeCit_glm_alts, ~ genotype * treatment), type = "response") 
                 width = 0.25,
                 size = 1.3,
                 position = position_dodge(width = 0.5)) +
+  stat_pvalue_manual(
+    emmeans(naglu_FeCit_glm_alts, pairwise ~ genotype, adjust = "tukey") %>%
+      .$contrasts %>%
+      as.data.frame() %>%
+      separate(contrast, into = c("group1", "group2"), sep = " - ") %>%
+      dplyr::filter(p.value < 0.05) %>%  
+      mutate(
+       y.position = 75,
+         label = sprintf("p = %.2g", p.value)           # 2 sig digits
+      ),
+    size = 5,
+    step.increase = 0.1,
+    y.position = "y.position",
+    bracket.nudge.y = 0,
+    tip.length = 0.05
+  ) +
   theme(plot.subtitle = element_markdown(size = 12, hjust = 0.5),
         legend.position = "bottom",
         plot.title = element_markdown(size = 18, hjust = 0.5), 
@@ -1280,7 +1313,7 @@ print(emmeans(naglu_FeCit_glm_alts, ~ genotype * treatment), type = "response") 
         axis.title.x = element_markdown(size = 16, 
                                         margin = unit(c(10, 0, 0, 0), "pt"))) +
         
-  scale_y_continuous(limits = c(0,0.25), breaks = seq(0,0.25,0.025)) +
+  scale_y_continuous(limits = c(0,0.3), breaks = seq(0,0.3,0.025)) +
   scale_color_viridis_d(option = "inferno", end = 0.7) +
   scale_fill_viridis_d(option = "inferno", end = 0.7) +
   labs(y = "Estimated alternation probability",
@@ -1289,7 +1322,7 @@ print(emmeans(naglu_FeCit_glm_alts, ~ genotype * treatment), type = "response") 
        subtitle = "Effect of genotype **p = 0.65**, treatment **p = 0.39**, geno * treat **p = 0.58** "
        )
 
-ggsave(filename = "nagluIPmodel_combinedaltsV2.svg", path = "output", width = 6, height = 6, dpi = 300)
+ggsave(filename = "nagluIPmodel_combinedaltsV3.svg", path = "output", width = 6, height = 6, dpi = 300)
 
 ```
 
@@ -1540,6 +1573,22 @@ print(emmeans(naglu_FeCit_glm_reps, ~ genotype * treatment), type = "response") 
                 width = 0.25,
                 size = 1.3,
                 position = position_dodge(width = 0.5)) +
+  stat_pvalue_manual(
+    emmeans(naglu_FeCit_glm_reps, pairwise ~ genotype, adjust = "tukey") %>%
+      .$contrasts %>%
+      as.data.frame() %>%
+      separate(contrast, into = c("group1", "group2"), sep = " - ") %>%
+      dplyr::filter(p.value < 0.11) %>%  
+      mutate(
+       y.position = 0.4,
+         label = sprintf("p = %.2g", p.value)           # 2 sig digits
+      ),
+    size = 5,
+    step.increase = 0.1,
+    y.position = "y.position",
+    bracket.nudge.y = 0,
+    tip.length = 0.05
+  ) +
   theme(plot.subtitle = element_markdown(size = 10, hjust = 0.5),
         legend.position = "bottom",
         plot.title = element_markdown(size = 18, hjust = 0.5), 
@@ -1553,7 +1602,7 @@ print(emmeans(naglu_FeCit_glm_reps, ~ genotype * treatment), type = "response") 
         axis.title.x = element_markdown(size = 16, 
                                         margin = unit(c(10, 0, 0, 0), "pt"))) +
         
-  scale_y_continuous(limits = c(0,0.39), breaks = seq(0,0.39,0.025)) +
+  scale_y_continuous(limits = c(0,0.4), breaks = seq(0,0.4,0.05)) +
   scale_color_viridis_d(option = "inferno", end = 0.7) +
   scale_fill_viridis_d(option = "inferno", end = 0.7) +
   labs(y = "Estimated repetition probability ",
@@ -1562,7 +1611,7 @@ print(emmeans(naglu_FeCit_glm_reps, ~ genotype * treatment), type = "response") 
        subtitle = "Effect of genotype **p = 0.15**, treatment **p = 0.66**, genotype * treatment **p = 0.027**"
        )
 
-ggsave(filename = "nagluIPmodel_combinedreps.svg", path = "output", width = 6, height = 6, dpi = 300)
+ggsave(filename = "nagluIPmodel_combinedrepsv3.svg", path = "output", width = 6, height = 6, dpi = 300)
 
 ```
 
